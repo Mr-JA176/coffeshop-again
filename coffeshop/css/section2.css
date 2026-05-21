@@ -1,0 +1,355 @@
+.page2 {
+    position: relative;
+}
+
+.container-menu {
+    width: 100%;
+    height: 150px;
+    position: absolute;
+    top: 0;
+    background-color: gray;
+    border-radius: 0 0 30px 30px;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+}
+
+.contain {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 10px;
+    width: 300px;
+    height: 130px;
+    /* background-color: blue; */
+    position: relative;
+}
+
+.contain-table1 {
+    color: white;
+}
+
+.contain-left {
+    position: absolute;
+    border-radius: 20px 20px 20px 20px;
+    left: 0;
+    margin-top: 10px;
+    width: 250px;
+    height: 45px;
+    background-color: red;
+}
+
+.contain-right {
+    position: absolute;
+    right: 0;
+    margin-top: 10px;
+    border-radius: 10px;
+    width: 45px;
+    height: 45px;
+    background-color: aqua;
+}
+
+.contain-bottom {
+    position: absolute;
+    bottom: 15px;
+
+    width: 100%;
+    /* background-color: aliceblue; */
+    padding-right: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.all,
+.food,
+.drink,
+.dessert {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 32px;
+    padding: 0 16px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-family: sans-serif;
+
+    color: white;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.all {
+    background: #d6cfc5;
+    color: black;
+}
+
+.food {
+    background: #7f8c6b;
+}
+
+.drink {
+    background: #8d6e63;
+}
+
+.dessert {
+    background: #c98b73;
+}
+
+.container-card-top {
+    position: absolute;
+    top: 100px;
+    margin-top: 30px;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+}
+
+.container-list-top {
+    position: absolute;
+    bottom: 0;
+    width: 340px;
+    height: 40px;
+    /* background-color: green; */
+}
+
+.list1 {
+    position: absolute;
+    left: 0;
+    width: 100px;
+    height: 40px;
+    /* background-color: red; */
+}
+
+.list1 p {
+    font-size: 12px;
+    text-align: justify;
+    position: relative;
+}
+
+.list1 .price1 {
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 5px;
+    width: 100%;
+    margin-left: 30px;
+    /* background-color: black; */
+}
+
+.list2 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 40px;
+    background-color: pink;
+
+}
+
+.list3 {
+    position: absolute;
+    right: 0;
+    width: 100px;
+    height: 40px;
+    background-color: lightcoral;
+
+}
+
+.container-list-mid {
+    position: absolute;
+    bottom: 0;
+    width: 340px;
+    height: 40px;
+    /* background-color: green; */
+}
+
+.list4 {
+    position: absolute;
+    left: 0;
+    width: 100px;
+    height: 40px;
+    background-color: red;
+
+}
+
+.list5 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 40px;
+    background-color: pink;
+
+}
+
+.list6 {
+    position: absolute;
+    right: 0;
+    width: 100px;
+    height: 40px;
+    background-color: lightcoral;
+
+}
+
+.container-list-bottom {
+    position: absolute;
+    bottom: 0;
+    width: 340px;
+    height: 40px;
+    /* background-color: green; */
+}
+
+.list7 {
+    position: absolute;
+    left: 0;
+    width: 100px;
+    height: 40px;
+    background-color: red;
+
+}
+
+.list8 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 40px;
+    background-color: pink;
+
+}
+
+.list9 {
+    position: absolute;
+    right: 0;
+    width: 100px;
+    height: 40px;
+    background-color: lightcoral;
+
+}
+
+
+.container-card-mid {
+    position: absolute;
+    top: 200px;
+    margin-top: 90px;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: green; */
+}
+
+.container-card-bottom {
+    position: absolute;
+    top: 200px;
+    margin-top: 250px;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: gray; */
+}
+
+.card1,
+.card2,
+.card3 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    background-color: red;
+
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    filter: blur(5px);
+
+    will-change: transform, opacity, filter;
+}
+
+.card1 {
+    background-color: red;
+    animation: swipeUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.card2 {
+    background-color: red;
+    animation: swipeUp 1s 0.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card3 {
+    background-color: green;
+    animation: swipeUp 1s 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.card4,
+.card5,
+.card6 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    filter: blur(5px);
+
+    will-change: transform, opacity, filter;
+}
+
+.card4 {
+    background-color: red;
+    animation: swipeUp 1s 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.card5 {
+    background-color: red;
+    animation: swipeUp 1s 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card6 {
+    background-color: green;
+    animation: swipeUp 1s 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.card7,
+.card8,
+.card9 {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    filter: blur(5px);
+
+    will-change: transform, opacity, filter;
+}
+
+.card7 {
+    background-color: red;
+    animation: swipeUp 1s 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.card8 {
+    background-color: red;
+    animation: swipeUp 1s 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card9 {
+    background-color: green;
+    animation: swipeUp 1s 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
